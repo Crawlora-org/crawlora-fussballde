@@ -1,6 +1,6 @@
 {
   "name": "crawlora/fussballde",
-  "description": "Crawlora Fussball.de API client with 27 endpoints for amateur football clubs, players, matches, statistics, news, and federation data",
+  "description": "PHP client for Crawlora's hosted Fussball.de API. Access amateur football clubs, players, matches, statistics, news, and federation data.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -45,6 +45,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-fussballde",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-fussballde/blob/main/php/README.md"
   }
 }

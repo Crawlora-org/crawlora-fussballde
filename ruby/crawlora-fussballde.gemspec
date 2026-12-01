@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-fussballde"
   spec.version = Crawlora::Fussballde::VERSION
   spec.summary = "Fussball.de API client for Crawlora (27 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted Fussball.de API. Covers amateur football clubs, players, matches, statistics, news, and federation data across 27 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted Fussball.de API. Access amateur football clubs, players, matches, statistics, news, and federation data. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"
