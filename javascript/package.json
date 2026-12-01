@@ -1,7 +1,7 @@
 {
   "name": "@crawlora-org/fussballde",
   "version": "0.1.0",
-  "description": "Crawlora Fussball.de API client with 27 endpoints for amateur football clubs, players, matches, statistics, news, and federation data",
+  "description": "JavaScript and TypeScript client for Crawlora's hosted Fussball.de API. Access amateur football clubs, players, matches, statistics, news, and federation data.",
   "homepage": "https://crawlora.net/?utm_source=npm&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-javascript-homepage",
   "bugs": { "url": "https://github.com/Crawlora-org/crawlora-fussballde/issues" },
   "keywords": ["crawlora", "api-client", "sdk", "web-scraping", "scraping-api", "fussballde", "fussball-de", "fussballde-api", "fussball-de-api", "fussballde-scraper", "fussball-de-scraper", "fussballde-data", "fussball-de-data", "fussballde-amateur-football-clubs", "fussballde-players", "fussballde-matches", "fussballde-statistics", "fussballde-news", "fussballde-federation-data"],

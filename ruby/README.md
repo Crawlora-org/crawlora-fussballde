@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted Fussball.de API at `https://api.crawlora.net/api/v1`. It exposes 27 endpoints covering amateur football clubs, players, matches, statistics, news, and federation data; it does not call or scrape Fussball.de directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-ruby-pricing)
+
 ## Install
 
 ```ruby

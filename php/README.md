@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted Fussball.de API at `https://api.crawlora.net/api/v1`. It exposes 27 endpoints covering amateur football clubs, players, matches, statistics, news, and federation data. It does not call or scrape Fussball.de directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fussballde-php-pricing)
+
 ## Install
 
 ```sh
